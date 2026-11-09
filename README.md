@@ -32,8 +32,10 @@ qubisoft-web/
 ├── assets/                  Compartida por las dos páginas
 │   ├── styles.css          Tokens de color, temas claro/oscuro y componentes
 │   ├── main.js             Tema, menú, cifras, galerías, año, analítica y visitas
-│   ├── favicon.svg         Icono de pestaña
-│   ├── logo-qubisoft.svg   Isotipo (por si lo necesitas suelto: firmas, redes)
+│   ├── favicon.svg         Icono de pestaña (logo cubo-constelación)
+│   ├── logo-qubisoft.svg   Isotipo para tema oscuro: esfera con el cubo-constelación
+│   ├── logo-qubisoft-light.svg  Isotipo para tema claro: trazo en degradado
+│   ├── *-antiguo.svg       Logo y favicon anteriores (cubo blanco sobre púrpura), por si hay que volver
 │   └── fonts/              Inter y JetBrains Mono en .woff2, auto-alojadas
 ├── server.js               Solo para el despliegue: sirve el sitio y cuenta visitas
 ├── package.json            Dependencia única: express
