@@ -1,0 +1,12 @@
+version: 1
+frontend:
+  phases:
+    build:
+      commands:
+        # Solo se publica el sitio: README.md y server.js quedan fuera.
+        - mkdir -p dist
+        - cp -r index.html en assets dist/
+  artifacts:
+    baseDirectory: dist
+    files:
+      - '**/*'
