@@ -4,8 +4,7 @@ frontend:
     build:
       commands:
         # Solo se publica el sitio: README.md y server.js quedan fuera.
-        - mkdir -p dist
-        - cp -r index.html en assets dist/
+        - npm run build
   artifacts:
     baseDirectory: dist
     files:
